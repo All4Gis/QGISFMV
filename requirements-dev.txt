@@ -11,7 +11,7 @@ pytest>=9.2.0
 numpy>=2.5.5
 pymisb==2.0.2
 # Debugging / hot reload (optional local workflow)
-debugpy>=1.8.22
+debugpy>=1.8.23
 watchdog>=7.1.1
 defusedxml==0.7.1
 
